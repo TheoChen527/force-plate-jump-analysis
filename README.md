@@ -1,6 +1,6 @@
 # fpjump: single-operator dual force-plate lower-limb assessment
 
-[中文说明见下方](#中文说明)
+**Author:** Theo Chen · [中文说明见下方](#中文说明)
 
 A small, transparent Python tool to analyse **countermovement jumps (CMJ / CMJ with arm swing), drop jumps and isometric mid-thigh pulls (IMTP)** recorded on **two force plates at 1000 Hz** (one foot per plate) and exported from **PASCO Capstone** (.csv or .xlsx).
 
@@ -107,4 +107,4 @@ fpjump imtp "IMTP.xlsx" --mass 75      # 提供体重后启用基线检查
 
 ## License
 
-MIT
+MIT © 2026 Theo Chen
